@@ -12,4 +12,4 @@ Hérna er nafnspjaldið:
 
 Að lokum er arduino kassin:
 
-![](
+![](https://github.com/Sakkrin/Safn/blob/0e7c3f4ba6b0c288a68d39b15e42656e6413a78d/Kassi_arduino.svg)
